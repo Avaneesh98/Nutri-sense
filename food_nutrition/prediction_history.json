@@ -1,0 +1,14 @@
+[
+  {
+    "label": "butter_naan",
+    "confidence": 0.9402212500572205,
+    "model": "Default (food_cnn_model.h5)",
+    "timestamp": "2025-11-25T19:14:14.029261"
+  },
+  {
+    "label": "butter_naan",
+    "confidence": 0.8943164944648743,
+    "model": "Default (food_cnn_model.h5)",
+    "timestamp": "2025-11-25T19:14:01.755714"
+  }
+]

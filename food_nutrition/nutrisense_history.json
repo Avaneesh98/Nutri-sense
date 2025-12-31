@@ -1,0 +1,16 @@
+[
+  {
+    "time": "2025-11-25T19:28:03.306888",
+    "label": "butter_naan",
+    "confidence": 0.4802223742008209,
+    "model": "EfficientNetB2",
+    "image": "012.jpg"
+  },
+  {
+    "time": "2025-11-25T19:23:51.325788",
+    "label": "butter_naan",
+    "conf": 0.8943164944648743,
+    "model": "food_cnn_model.h5",
+    "image": "007.jpg"
+  }
+]

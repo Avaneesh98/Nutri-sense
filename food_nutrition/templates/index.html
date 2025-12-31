@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>NutriSense — EfficientNetB2</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="page">
+
+    <!-- Banner (uses uploaded infographic path) -->
+    <!-- <div class="banner">
+      <img src="/mnt/data/An_infographic_titled_&quot;NutriSense&quot;_displays_inform.png" alt="NutriSense Banner" />
+    </div> -->
+
+    <header class="header">
+      <div>
+        <h1 class="brand">NutriSense</h1>
+        <p class="tag">AI Food Classifier — single prediction • nutrition</p>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="left card">
+        <h2>Upload image</h2>
+        <input id="fileInput" type="file" accept="image/*" />
+        <div id="previewBox" class="preview empty">
+          <div class="placeholder">400 × 250 preview</div>
+        </div>
+
+        <button id="predictBtn" class="btn primary">Analyze Image</button>
+        <div id="status" class="status"></div>
+      </section>
+
+      <section class="right card">
+        <h2>Result</h2>
+
+        <div id="resultCard" class="result-card hidden">
+          <div class="result-top">
+            <div>
+              <div class="label-title">Prediction</div>
+              <div id="predLabel" class="pred-label">—</div>
+            </div>
+            <div class="confidence" id="predConf">—</div>
+          </div>
+
+          <div class="nutrition" id="nutrition">
+            <div class="nut-placeholder">Nutrition will appear here after prediction</div>
+          </div>
+        </div>
+
+        <div id="noResult" class="no-result">No prediction yet — upload an image and click Analyze Image</div>
+      </section>
+    </main>
+
+    <footer class="footer">Built with ❤️ — NutriSense</footer>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
